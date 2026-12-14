@@ -1,0 +1,11 @@
+Crew Roster -- Q3
+==================
+M. Okonjo       -- Deck
+T. Haddad       -- Deck
+R. Lindqvist    -- Engineering
+S. Faraday      -- Engineering
+
+Note: engineering keeps their own share, not linked from here -- ask
+IT if you need it. It's called "ops", same server.
+
+Flag 2: FLAG2_PLACEHOLDER
